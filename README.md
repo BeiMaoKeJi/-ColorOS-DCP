@@ -1,110 +1,142 @@
 <div align="center">
-  <img src="docs/images/banner.png" alt="ColorOS DCP演示" width="100%">
+
+<img src="docs/logo.png" style="width: 128px; border-radius: 50%;" alt="logo">
+
+<h1>ColorOS DCP演示</h1>
+
+**[中文](#zh) | [English](#en)**
+
+The appearance-level DPC demo built on Shizuku and the official DevicePolicyManager API.
+
+[![Release](https://img.shields.io/badge/Release-v2.0-blue.svg?logo=github)](https://github.com/BeiMaoKeJi/-ColorOS-DCP/releases)
+[![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?logo=android)](https://developer.android.com)
+[![Shizuku](https://img.shields.io/badge/Powered%20by-Shizuku-7B68EE.svg?logo=android)](https://shizuku.rikka.app/)
+[![License](https://img.shields.io/badge/License-Custom-orange.svg?logo=gnu)](/LICENSE)
+
 </div>
-
-<div align="center">
-
-**ColorOS DCP演示 · `com.beimao.dcp`**
-
-基于 Shizuku（ADB 权限）与官方 `DevicePolicyManager` 公开 API 的设备托管**外观演示**应用，适配一加 11 / ColorOS。
-
-`Kotlin` · `Material 3` · `minSdk 26` · `targetSdk 34` · 无 root · 无 LSPosed · 无 hook · 无悬浮窗
-
-</div>
-
-> ⚠️ **免责声明**：本项目仅用于玩机学习与界面外观演示，**不具备任何实际监管、监控或设备管控能力**，仅限在**自用设备**上使用。请勿用于他人设备或任何非法用途，后果由使用者自行承担。
 
 ---
 
-## 这是什么
+<a id="zh"></a>
 
-一个能把自己注册成 **设备所有者（Device Owner）** 的 DPC 小工具，用来演示 Android 企业托管在 ColorOS 上到底能改哪些东西：
+## 中文
 
-| 目标效果 | 实现方式 |
-| --- | --- |
-| 企业托管安全弹窗带上组织信息 | `setOrganizationName()` |
-| 锁屏底部显示支持消息 | `setDeviceOwnerLockScreenInfo()` |
-| 受限设置弹窗 / 应用详情显示支持信息 | `setShortSupportMessage()` / `setLongSupportMessage()` |
-| 系统「受管理设备信息」页面 | 官方 `android.settings.ENTERPRISE_PRIVACY_SETTINGS` 入口 |
+[↑ English](#en)
 
-**不做**：注入布局、修改 SystemUI、hook 系统进程、申请多余权限。
+ColorOS DCP演示 是一个**只做外观演示**的 DPC 应用：借助 Shizuku 的 ADB 权限把自身设为设备所有者，再用官方 `DevicePolicyManager` 公开 API 写入托管文案。不使用 root、LSPosed、hook，也不注入布局或修改系统 UI。
 
-## 页面结构（Material 3）
+### 内置四页
 
-- **概览** — Shizuku 运行 / 授权状态卡片、设备所有者状态卡片；快速操作：应用配置、跳转系统托管详情。
-- **托管配置** — 组织名称、短支持消息、长支持消息、锁屏提示文字四项独立输入 + 实时预览；改动只保存在本机，点「应用配置」才写入系统。
-- **操作管理** — 展示当前托管状态，提供「移除设备所有者」（含二次确认与异常捕获）。
-- **关于** — 项目信息、GitHub 仓库入口、开发者署名、许可证与免责声明。
+| 页面 | 说明 |
+|---|---|
+| 概览 | Shizuku 运行 / 授权状态、设备所有者状态，快速应用配置与跳转系统托管详情 |
+| 托管配置 | 组织名称、短 / 长支持消息、锁屏提示文字四项独立输入，实时预览 |
+| 操作管理 | 当前托管状态与「移除设备所有者」，含二次确认与异常捕获 |
+| 关于 | 项目信息、仓库入口、版权归属、许可证与免责声明 |
 
-## 工作原理
+### 特性
 
-1. Shizuku 授权后，应用 `bindUserService` 绑定一个运行在 **shell（uid 2000）** 的 `DpcShellService`。
-2. 该进程内反射取得 `device_policy` 系统服务的 Binder（`IDevicePolicyManager$Stub.asInterface`），依次调用 `setActiveAdmin` 与 `setDeviceOwner`，效果等价于 `adb shell dpm set-device-owner`。
-3. Android 16 起 `setActiveAdmin` 增加 `String provisioningContext` 参数，代码做了 3 参 / 4 参动态匹配；Binder 路径失败时，在同一 shell 进程内兜底执行 `/system/bin/dpm set-device-owner <component>`。
-4. 成为设备所有者后，才用公开的 `DevicePolicyManager` API 写入四项托管文案。
+- 仅调用官方 `DevicePolicyManager` API，零 hook、零反射修改系统行为
+- 一键激活设备所有者：Shizuku Binder 调用 + `/system/bin/dpm` 兜底
+- 四项托管文案全部可自定义，改动本地保存，点「应用配置」才写入系统
+- 一屏跳转系统自带「受管理设备信息」页，验证组织名称是否生效
+- Material 3 卡片式界面，自适应图标，支持深浅色
 
-## 使用步骤
+### 使用
 
-1. 安装并激活 [Shizuku](https://shizuku.rikka.app/)（无线调试或 ADB 启动）。
-2. 打开本应用，授予 Shizuku 权限。
-3. 在「托管配置」页填写文案并保存。
-4. 回「概览」页点 **应用配置**。
-5. 需要确认效果时点 **跳转系统托管详情**（设置 → 安全与隐私 → 更多安全与隐私设置 → 受管理设备信息）。
-6. 想恢复原状：到「操作管理」页点 **移除设备所有者**。
+1. 安装并激活 [Shizuku](https://shizuku.rikka.app/)
+2. 打开本应用并授予 Shizuku 权限
+3. 在「托管配置」页填写文案并保存
+4. 回「概览」页点 **应用配置**
+5. 需要核对时点 **跳转系统托管详情**
+6. 想恢复原状：到「操作管理」页点 **移除设备所有者**
 
-> 激活失败的常见原因：设备上已存在其他账号、开启了多用户 / 应用双开、已有其他设备所有者。请先清理后再试。
+> 激活失败常见原因：设备上已有其他账号、开启多用户 / 应用双开、已存在其他设备所有者。
 
-## 构建
+### 构建
 
 ```bash
 git clone https://github.com/BeiMaoKeJi/-ColorOS-DCP.git
-cd ColorOS-DCP
+cd ./-ColorOS-DCP
 # local.properties 写入 sdk.dir=<你的 Android SDK 路径>
 ./gradlew :app:assembleDebug
 ```
 
-产物：`app/build/outputs/apk/debug/app-debug.apk`
+产物位于 `app/build/outputs/apk/debug/`。Gradle 8.7 · AGP 8.5.2 · Kotlin 2.0.20 · JDK 17 · minSdk 26 / targetSdk 34。
 
-- Gradle 8.7 · AGP 8.5.2 · Kotlin 2.0.20 · JDK 17
-- 依赖：`androidx.core:core-ktx`、`androidx.appcompat:appcompat`、`com.google.android.material`（M3）、`dev.rikka.shizuku:api` / `:provider`（13.1.5）
-- 合并后权限只有两项：`moe.shizuku.manager.permission.API_V23` 与自用的 `DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION`
+### 已知限制
 
-## 目录
+- 状态栏托管标识文字 / 图标由 ColorOS 与 SystemUI 控制，公开 DPC API 无法修改
+- 部分 ColorOS 版本的锁屏提示文字会被系统锁屏策略隐藏或替换
+- 本项目仅为外观演示，**不具备任何真实管控能力**
 
+### 联系
+
+- GitHub：[BeiMaoKeJi](https://github.com/BeiMaoKeJi)
+- 原仓库：[BeiMaoKeJi/-ColorOS-DCP](https://github.com/BeiMaoKeJi/-ColorOS-DCP)
+
+---
+
+<a id="en"></a>
+
+## English
+
+[↑ 中文](#zh)
+
+ColorOS DCP Demo is an **appearance-only** DPC app. It uses Shizuku's ADB privilege to make itself the device owner, then writes managed-device texts through the official `DevicePolicyManager` API. No root, no LSPosed, no hooks, no layout injection, no system UI modification.
+
+### Built-in screens
+
+| Screen | Description |
+|---|---|
+| Overview | Shizuku run / permission state, device-owner state, quick apply and jump to system managed info |
+| Managed config | Four independent inputs — organization name, short / long support message, lock screen text — with live preview |
+| Operations | Current managed state and "remove device owner", with confirmation and error capture |
+| About | Project info, repository link, copyright, license and disclaimer |
+
+### Features
+
+- Official `DevicePolicyManager` API only — zero hooks, no patching of system behavior
+- One-tap device owner activation: Shizuku binder call with a `/system/bin/dpm` fallback
+- All four managed texts are customizable; edits stay local until you tap Apply
+- One-tap jump to the system "Managed device info" page to verify the organization name
+- Material 3 card UI, adaptive icon, light and dark theme support
+
+### Usage
+
+1. Install and activate [Shizuku](https://shizuku.rikka.app/)
+2. Open the app and grant Shizuku permission
+3. Fill in the texts on the Managed config screen and save
+4. Return to Overview and tap **Apply config**
+5. Tap **Open managed info** to check the result
+6. To restore: tap **Remove device owner** on the Operations screen
+
+> Common activation failures: existing accounts on the device, multi-user / app cloning enabled, or another device owner already present.
+
+### Build
+
+```bash
+git clone https://github.com/BeiMaoKeJi/-ColorOS-DCP.git
+cd ./-ColorOS-DCP
+# put sdk.dir=<your Android SDK path> into local.properties
+./gradlew :app:assembleDebug
 ```
-ColorOS-DCP/
-├── app/src/main/
-│   ├── java/com/beimao/dcp/
-│   │   ├── MainActivity.kt          # 单 Activity + 底部导航
-│   │   ├── OverviewFragment.kt      # 概览页
-│   │   ├── ConfigFragment.kt        # 托管配置页
-│   │   ├── OperationsFragment.kt    # 操作管理页
-│   │   ├── AboutFragment.kt         # 关于页
-│   │   ├── DpcController.kt         # DPM 调用与文案写入
-│   │   ├── DpcShellService.kt       # 运行在 shell 的 Binder 服务
-│   │   ├── DpcAdminReceiver.kt      # 设备管理员接收器
-│   │   └── ManagedInfoCenter.kt     # 托管信息重同步与页面跳转
-│   ├── aidl/com/beimao/dcp/IDpcShellService.aidl
-│   └── res/                          # M3 布局、导航、图标
-├── docs/images/                      # 仓库展示图与图标
-├── LICENSE
-└── README.md
-```
 
-## 已知限制
+Output: `app/build/outputs/apk/debug/`. Gradle 8.7 · AGP 8.5.2 · Kotlin 2.0.20 · JDK 17 · minSdk 26 / targetSdk 34.
 
-- 系统状态栏的托管标识文字 / 图标由 ColorOS 与 SystemUI 控制，**公开 DPC API 无法修改**。
-- 部分 ColorOS 版本的锁屏提示文字会被系统锁屏策略隐藏或替换。
-- 本项目只调用官方 API，不同系统版本的字段展示位置可能略有差异。
+### Known limits
 
-## 许可证
+- The status bar managed badge is controlled by ColorOS and SystemUI; public DPC APIs cannot change it
+- The lock screen text may be hidden or replaced by the system policy on some ColorOS builds
+- This project is an appearance demo and has **no real management capability**
 
-本项目采用自定义的 **[ColorOS-DCP 自定义许可协议 v1.0（中英双语）](LICENSE)**，核心条款：
+### Community
 
-- ✅ 允许个人学习、研究、自用修改，允许免费转载
-- ✅ 转载 / 分支 / 二次分发须完整保留**原仓库地址**、**版权归属 BeiMaoKeJi**、**组织地址**与**来源声明**
-- ❌ **禁止任何商业化**
-- ❌ **禁止倒卖、转卖、售卖、付费下载、代装代配置收费及任何变相收费**
-- ❌ 商用须事先取得版权持有人书面许可
+- GitHub: [BeiMaoKeJi](https://github.com/BeiMaoKeJi)
+- Repository: [BeiMaoKeJi/-ColorOS-DCP](https://github.com/BeiMaoKeJi/-ColorOS-DCP)
 
-版权归属：**BeiMaoKeJi** · 组织地址：<https://github.com/BeiMaoKeJi> · 原仓库：<https://github.com/BeiMaoKeJi/-ColorOS-DCP>
+## License
+
+ColorOS-DCP Custom License v1.0 © BeiMaoKeJi
+
+禁止商业化与倒卖，必须保留原仓库地址与来源声明。Non-commercial use only; attribution to the original repository is required.
