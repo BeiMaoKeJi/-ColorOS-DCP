@@ -140,3 +140,11 @@ Output: `app/build/outputs/apk/debug/`. Gradle 8.7 · AGP 8.5.2 · Kotlin 2.0.20
 ColorOS-DCP Custom License v1.0 © BeiMaoKeJi
 
 禁止商业化与倒卖，必须保留原仓库地址与来源声明。Non-commercial use only; attribution to the original repository is required.
+
+---
+
+## 开发说明 / Development Note
+
+本项目由 **豆包智能体** 与 **DeepSeek** 协同完成开发。
+
+> This project was developed through collaboration between **Doubao Agent** and **DeepSeek**.
