@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<device-admin xmlns:android="http://schemas.android.com/apk/res/android">
+    <!--
+        本 Demo 只需要设备所有者身份来设置组织名称 / 支持消息 / 锁屏文案，
+        不申请 wipe-data、force-lock、watch-login 等任何额外设备管理策略。
+    -->
+    <uses-policies />
+</device-admin>

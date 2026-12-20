@@ -1,0 +1,270 @@
+ColorOS-DCP Custom License v1.0
+ColorOS-DCP 自定义许可协议 v1.0
+=========================================================================
+
+Project / 项目名称：ColorOS DCP演示（ColorOS-DCP）
+Original Repository / 原仓库：https://github.com/BeiMaoKeJi/-ColorOS-DCP
+Copyright Holder / 版权归属：BeiMaoKeJi
+Organization Address / 组织地址：https://github.com/BeiMaoKeJi
+Copyright (c) 2026 BeiMaoKeJi. All rights reserved.
+
+本协议适用于本仓库内全部源代码、AIDL 接口、资源文件（布局 / 图标 / 图片）、
+构建脚本、文档、README、发布产物（APK 等）及其任何修改版本或衍生作品
+（以下统称“本项目”）。
+
+This license applies to all source code, AIDL interfaces, resources
+(layouts, icons, images), build scripts, documents, README files, released
+artifacts (APKs) and any modified or derivative version of this project
+(the "Project").
+
+BY DOWNLOADING, CLONING, COPYING, COMPILING, MODIFYING OR DISTRIBUTING
+THE PROJECT, YOU ACCEPT ALL TERMS BELOW IN FULL. IF YOU DO NOT AGREE,
+STOP USING IT AND DELETE ALL COPIES IMMEDIATELY.
+
+下载、克隆、复制、编译、修改、分发或以任何方式使用本项目，即视为你已完整
+阅读、理解并接受本协议全部条款。如不同意任何条款，请立即停止使用并删除
+全部副本。
+
+-------------------------------------------------------------------------
+第 1 条  定义 / 1. Definitions
+-------------------------------------------------------------------------
+1.1  “本项目”指上述原仓库中的全部内容及其编译产物。
+1.2  “修改版本”指对本项目源码、资源或文档进行任何增删、改写、移植、
+     重构后形成的作品。
+1.3  “分发”指以任何方式向第三方提供本项目或其修改版本，包括但不限于
+     上传代码托管平台、网盘、论坛、群聊、应用商店、资源站，以及提供
+     编译好的安装包下载。
+1.4  “商业使用”指以直接或间接获取经济利益为目的的使用，判定标准见第 4 条。
+1.5  “署名信息”指第 3 条列明的原仓库地址、版权归属、组织地址与来源声明。
+
+"Project" means everything in the original repository above and its builds.
+"Modified Version" means any work derived by adding, removing, rewriting,
+porting or refactoring the Project. "Distribute" means making the Project
+or a Modified Version available to any third party by any means, including
+code hosting platforms, cloud drives, forums, chat groups, app stores,
+download sites and prebuilt APK downloads. "Commercial Use" means any use
+aimed at direct or indirect economic benefit, as defined in Clause 4.
+"Attribution" means the repository address, copyright holder, organization
+address and origin statement listed in Clause 3.
+
+-------------------------------------------------------------------------
+第 2 条  授予的权利 / 2. Grant of Rights
+-------------------------------------------------------------------------
+在完全遵守本协议的前提下，版权持有人授予你一项免费的、非独占的、不可转让的、
+可撤回的许可，允许你：
+
+2.1  为个人学习、技术研究、兴趣玩机之目的，获取、阅读、编译、运行本项目；
+2.2  为个人自用目的修改源码，并在自己拥有或有权控制的设备上使用修改版本；
+2.3  在不收取任何费用、不设置任何付费门槛的前提下，转载或分享本项目及
+     其修改版本，但必须同时满足第 3 条与第 5 条的全部要求。
+
+本协议未明示授予的权利，均由版权持有人保留。
+
+Subject to full compliance, you are granted a free, non-exclusive,
+non-transferable, revocable license to: (a) obtain, read, compile and run
+the Project for personal study, research and hobby use; (b) modify it for
+your own personal use on devices you own or control; (c) repost or share
+the Project or a Modified Version free of charge and without any paywall,
+provided Clauses 3 and 5 are fully satisfied. All rights not expressly
+granted are reserved by the copyright holder.
+
+-------------------------------------------------------------------------
+第 3 条  强制署名与来源声明 / 3. Mandatory Attribution
+-------------------------------------------------------------------------
+3.1  任何复制、分支（fork）、修改版本、转载、再分发或二次发布，必须完整、
+     显著、未被遮挡地保留以下署名信息：
+
+     (1) 原仓库地址：https://github.com/BeiMaoKeJi/-ColorOS-DCP
+     (2) 版权归属：BeiMaoKeJi
+     (3) 组织地址：https://github.com/BeiMaoKeJi
+     (4) 本协议文件（LICENSE）全文，文件名与内容均不得更改或删除
+
+3.2  必须以清晰可读的方式附上来源声明，推荐原文如下：
+
+     “本项目基于 ColorOS-DCP，版权归属 BeiMaoKeJi，
+       原仓库：https://github.com/BeiMaoKeJi/-ColorOS-DCP
+       组织地址：https://github.com/BeiMaoKeJi”
+
+3.3  署名的展示位置要求：
+
+     (1) 源码分发：必须出现在 README 首屏可见区域，并保留在源码文件的
+         版权注释头中；
+     (2) 应用分发：必须出现在应用「关于」页面或等价的可见位置；
+     (3) 二进制 / 安装包分发：必须在发布页、下载页或随附说明文档中标注。
+
+3.4  链接须为可点击的原始地址，不得使用短链跳转、重定向或失效地址替代。
+
+3.5  严禁以下行为：删除、隐藏、缩小、改为图片不可复制、置于折叠区深处、
+     以其他文字覆盖等方式淡化署名信息；严禁改名、换图标后冒充为自己的
+     原创作品；严禁声称本项目由你开发或获得你的官方背书。
+
+3.6  修改版本必须标注“本文件已由原版修改”，并说明修改内容与修改日期，
+     且不得删除原作者与来源信息。
+
+Any copy, fork, Modified Version, repost or redistribution MUST keep the
+following intact, prominent and unobstructed: (1) the original repository
+address https://github.com/BeiMaoKeJi/-ColorOS-DCP; (2) the copyright
+holder BeiMaoKeJi; (3) the organization address
+https://github.com/BeiMaoKeJi; (4) this LICENSE file in full, unrenamed
+and unmodified. A readable origin statement must be attached, recommended
+as: "This project is based on ColorOS-DCP, copyright BeiMaoKeJi, original
+repository https://github.com/BeiMaoKeJi/-ColorOS-DCP, organization
+https://github.com/BeiMaoKeJi". Placement: in source distributions the
+statement must be visible on the first screen of the README and kept in
+source headers; in app distributions it must appear on the About screen or
+an equivalent visible place; in binary distributions it must appear on the
+release or download page or in accompanying documentation. Links must be
+the clickable original URLs, not shortlinks, redirects or dead links. It is
+strictly prohibited to remove, hide, shrink, convert to non-copyable
+images, bury in collapsed sections or overwrite the attribution, to rename
+or re-icon the project and present it as your own original work, or to
+claim that you developed it or that it is endorsed by you. Modified
+Versions must be marked "modified from the original" with a description of
+changes and the modification date, without deleting author or origin info.
+
+-------------------------------------------------------------------------
+第 4 条  禁止商业化 / 4. Non-Commercial Only
+-------------------------------------------------------------------------
+4.1  本项目仅供个人学习与外观演示，严禁任何形式的商业使用。
+
+4.2  以下行为均被明确禁止，包括但不限于：
+
+     (1) 出售、转卖、倒卖、拍卖本项目或其任何副本、修改版本、编译产物；
+     (2) 出租、出借、许可、转让本项目以获取对价；
+     (3) 付费下载、付费解锁、付费获取源码、会员专享、订阅专享、积分兑换；
+     (4) 将本项目打包进任何收费软件、付费课程、付费社群、付费知识星球、
+         付费工具合集或付费服务；
+     (5) 上架应用商店、资源站、下载站、代码交易平台，以获取下载分成、
+         广告收益、流量变现或排名收益；
+     (6) 以本项目为卖点开展代装、代配置、代激活、代刷机、远程调试等
+         有偿服务；
+     (7) 将本项目用于为客户交付、外包项目、商业演示、商业产品集成；
+     (8) 在项目页面设置捐赠、打赏、赞助作为获取使用权限或下载权限的前提；
+     (9) 以本项目引流至付费产品、付费群、私域成交；
+     (10) 任何其他直接或间接获取经济利益的使用方式。
+
+4.3  判定原则：只要使用行为与任何形式的经济收益、流量变现、商业推广
+     存在直接或间接关联，即视为商业使用，无需以是否实际盈利为条件。
+
+4.4  本协议不授予任何商业授权。确需商业使用，必须事先取得版权持有人的
+     书面许可，并另行签署授权文件；口头许可、聊天记录中的模糊表述均无效。
+
+The Project is for personal study and appearance demonstration only. Any
+Commercial Use is strictly prohibited, including but not limited to:
+selling, reselling, auctioning the Project or any copy, Modified Version or
+build; renting, lending, licensing or transferring it for consideration;
+paid downloads, paid unlocking, paid access to source, membership-only or
+subscription-only releases, points redemption; bundling into paid software,
+paid courses, paid communities, paid knowledge groups or paid services;
+uploading to app stores, resource or download sites, or code marketplaces
+for download revenue, advertising, traffic monetization or ranking gains;
+paid installation, configuration, activation, flashing or remote debugging
+services built on the Project; delivering it to clients, outsourcing,
+commercial demos or commercial product integration; gating usage or
+download behind donations, tips or sponsorship; using the Project to drive
+traffic to paid products, paid groups or private sales; and any other use
+aimed at direct or indirect economic benefit. A use counts as Commercial
+Use whenever it is directly or indirectly connected to economic gain,
+traffic monetization or commercial promotion, whether or not profit is
+actually made. No commercial license is granted here; commercial use
+requires prior written permission and a separate written agreement — oral
+permission or vague statements in chat logs are void.
+
+-------------------------------------------------------------------------
+第 5 条  分发与修改条件 / 5. Distribution & Modification
+-------------------------------------------------------------------------
+5.1  分发时必须原样附带本 LICENSE 文件，不得改名、删减或替换为其他协议；
+5.2  分发不得收取任何费用，不得设置广告门槛、关注门槛、加群门槛；
+5.3  分发修改版本时，须同时提供修改说明，并保留全部署名信息；
+5.4  不得将本项目整体或实质性部分重新冠名后作为独立项目发布；
+5.5  不得移除、替换本项目的图标、名称后以新名称发布以规避本协议。
+
+When distributing, this LICENSE must be included unchanged and must not be
+renamed, truncated or replaced by another license; distribution must be
+free of charge and free of ad, follow or group-join gates; Modified
+Versions must ship with a change description and full Attribution; the
+Project or its substantial parts must not be renamed and released as an
+independent project; the icon or name must not be swapped to evade this
+license.
+
+-------------------------------------------------------------------------
+第 6 条  使用限制与合规 / 6. Restrictions
+-------------------------------------------------------------------------
+6.1  本项目仅为界面外观与技术演示，不具备真实监管、监控或设备管控能力，
+     不得宣传为可用的 MDM / 设备管理产品，不得用于任何商业宣传话术。
+6.2  仅可在你拥有所有权或已获得明确授权的设备上使用；严禁用于他人设备、
+     未知归属设备或任何未经授权的设备。
+6.3  严禁将本项目用于规避系统安全机制、侵犯他人隐私、实施欺诈、伪造
+     企业身份、冒充他人组织或其他违法犯罪活动。
+6.4  使用者应自行确保使用行为符合所在地法律法规、设备厂商政策与平台规则。
+6.5  不得以误导方式使用本项目名称、图标、版权持有人名称或组织地址。
+
+The Project is an appearance and technical demo only, with no real
+management, monitoring or control capability; it must not be marketed as a
+usable MDM or device management product. Use it only on devices you own or
+are expressly authorized to control; never on third-party, unknown or
+unauthorized devices. Do not use it to bypass system security, violate
+privacy, commit fraud, forge an enterprise identity, impersonate an
+organization, or engage in any unlawful activity. You are solely
+responsible for compliance with applicable laws, vendor policies and
+platform rules. Do not use the project name, icon, copyright holder name
+or organization address in a misleading way.
+
+-------------------------------------------------------------------------
+第 7 条  无担保与责任限制 / 7. No Warranty & Liability
+-------------------------------------------------------------------------
+7.1  本项目按“现状”（AS IS）提供，不附带任何明示或默示担保，包括但不限于
+     适销性、特定用途适用性、不侵权、无错误及运行不中断的担保。
+7.2  使用本项目可能使设备进入设备所有者状态，从而影响系统设置、应用管理、
+     账号与数据。请在充分了解风险后自行决定是否使用。
+7.3  因使用或无法使用本项目导致的任何直接或间接损失（包括设备故障、系统
+     异常、数据丢失、账号受限、法律纠纷、第三方索赔等），版权持有人不承担
+     任何责任。
+7.4  你因违反本协议或相关法律而导致的第三方索赔，由你自行承担并负责赔偿。
+
+The Project is provided "AS IS", without any express or implied warranty,
+including merchantability, fitness for a particular purpose,
+non-infringement, error-free operation or uninterrupted availability.
+Using it may put a device into device-owner state and affect system
+settings, app management, accounts and data; proceed only after
+understanding the risks. The copyright holder is not liable for any direct
+or indirect damages, including device failure, system issues, data loss,
+account restrictions, legal disputes or third-party claims. You
+indemnify the copyright holder against third-party claims arising from
+your breach of this license or of applicable law.
+
+-------------------------------------------------------------------------
+第 8 条  终止 / 8. Termination
+-------------------------------------------------------------------------
+8.1  你违反本协议任一条款时，本协议授予的全部权利立即自动终止，无需另行通知。
+8.2  终止后你必须在 24 小时内停止使用，并删除本项目及其全部副本、修改版本
+     与衍生版本，同时停止一切分发行为。
+8.3  第 3 条、第 4 条、第 7 条在本协议终止后继续有效。
+
+Any violation terminates all rights granted here immediately and
+automatically, without notice. You must then, within 24 hours, stop using
+the Project, delete all copies, Modified Versions and derivatives, and
+cease all distribution. Clauses 3, 4 and 7 survive termination.
+
+-------------------------------------------------------------------------
+第 9 条  其他 / 9. Miscellaneous
+-------------------------------------------------------------------------
+9.1  本协议任一条款被认定无效或不可执行，不影响其余条款的效力。
+9.2  本协议构成双方就本项目达成的完整约定，取代此前的任何口头或书面说明。
+9.3  版权持有人保留对本协议的最终解释权，并有权随时修订；修订版本自发布
+     之日起生效，继续使用即视为接受修订内容。
+9.4  本协议以中文文本为准，英文文本仅作辅助理解之用。
+
+If any provision is held invalid or unenforceable, the remaining
+provisions stay in effect. This license is the entire agreement regarding
+the Project and supersedes prior oral or written statements. The copyright
+holder reserves the final right of interpretation and may revise this
+license at any time; revisions take effect on publication, and continued
+use constitutes acceptance. The Chinese text prevails; the English text is
+provided for convenience only.
+
+-------------------------------------------------------------------------
+联系方式 / Contact
+原仓库 / Original Repository：https://github.com/BeiMaoKeJi/-ColorOS-DCP
+组织地址 / Organization：https://github.com/BeiMaoKeJi
+-------------------------------------------------------------------------
