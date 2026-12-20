@@ -11,8 +11,8 @@ android {
         applicationId = "com.beimao.dcp"
         minSdk = 26          // setOrganizationName 作为设备所有者从 Android 8.0 (API 26) 起可用
         targetSdk = 34
-        versionCode = 5
-        versionName = "2.0"
+        versionCode = 6
+        versionName = "2.1"
     }
 
     buildTypes {

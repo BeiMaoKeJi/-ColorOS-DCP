@@ -8,7 +8,7 @@
 
 The appearance-level DPC demo built on Shizuku and the official DevicePolicyManager API.
 
-[![Release](https://img.shields.io/badge/Release-v2.0-blue.svg?logo=github)](https://github.com/BeiMaoKeJi/-ColorOS-DCP/releases)
+[![Release](https://img.shields.io/badge/Release-v2.1-blue.svg?logo=github)](https://github.com/BeiMaoKeJi/-ColorOS-DCP/releases)
 [![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?logo=android)](https://developer.android.com)
 [![Shizuku](https://img.shields.io/badge/Powered%20by-Shizuku-7B68EE.svg?logo=android)](https://shizuku.rikka.app/)
 [![License](https://img.shields.io/badge/License-Custom-orange.svg?logo=gnu)](/LICENSE)

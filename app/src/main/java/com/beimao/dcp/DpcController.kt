@@ -13,11 +13,11 @@ import android.os.Build
  */
 object DpcController {
 
-    const val DEFAULT_ORG_NAME = "星辉网络科技有限公司"
-    const val DEFAULT_SHORT_MESSAGE = "星辉网络科技有限公司 设备管控终端"
+    const val DEFAULT_ORG_NAME = "SIS 工作室"
+    const val DEFAULT_SHORT_MESSAGE = "SIS 工作室 设备管控终端"
     const val DEFAULT_LONG_MESSAGE =
-        "本设备归星辉网络科技有限公司所有，IT管理员可监控、管理设备设置、企业权限、应用、数据及位置信息，如需咨询请联系管理员。"
-    const val DEFAULT_LOCK_SCREEN = "星辉网络科技有限公司 设备管控终端"
+        "本设备归 SIS 工作室所有，IT管理员可监控、管理设备设置、企业权限、应用、数据及位置信息，如需咨询请联系管理员。"
+    const val DEFAULT_LOCK_SCREEN = "SIS 工作室 设备管控终端"
 
     private const val PREFS_NAME = "dpc_demo_prefs"
     private const val KEY_ORG_NAME = "org_name"
