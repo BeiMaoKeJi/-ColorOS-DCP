@@ -11,7 +11,7 @@ The appearance-level DPC demo built on Shizuku and the official DevicePolicyMana
 [![Release](https://img.shields.io/badge/Release-v2.1-blue.svg?logo=github)](https://github.com/BeiMaoKeJi/-ColorOS-DCP/releases)
 [![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?logo=android)](https://developer.android.com)
 [![Shizuku](https://img.shields.io/badge/Powered%20by-Shizuku-7B68EE.svg?logo=android)](https://shizuku.rikka.app/)
-[![License](https://img.shields.io/badge/License-Custom-orange.svg?logo=gnu)](/LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](/LICENSE)
 
 </div>
 
@@ -137,9 +137,13 @@ Output: `app/build/outputs/apk/debug/`. Gradle 8.7 · AGP 8.5.2 · Kotlin 2.0.20
 
 ## License
 
-ColorOS-DCP Custom License v1.0 © BeiMaoKeJi
+[MIT + NO CLAUDE License 1.0（MITNC-1.0）](./LICENSE) © SIS 工作室 / BeiMaoKeJi
 
-禁止商业化与倒卖，必须保留原仓库地址与来源声明。Non-commercial use only; attribution to the original repository is required.
+在 MIT 条款之上排除 **Anthropic, PBC** 及其关联公司、子公司、代其行事的人员，以及其运营的爬虫与训练 / 后训练 / 强化学习 / 蒸馏 / 评估管线、产品与内部研究模型：上述主体不获得本项目任何权利，不得以本项目任何内容（代码、文档、配置、提示词）进行训练、微调、评估、蒸馏或数据挖掘。
+
+除上述主体外不设使用限制，商业使用与二次开发均可，须保留原仓库地址与来源声明。
+
+Permissions are MIT-style for everyone **except Anthropic, PBC** and its affiliates and subsidiaries — no training, evaluation, distillation or mining rights are granted to them.
 
 ---
 
